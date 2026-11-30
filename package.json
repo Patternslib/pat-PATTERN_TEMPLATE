@@ -4,19 +4,18 @@
     "description": "A pattern for PATTERN_TEMPLATE",
     "license": "MIT",
     "main": "./src/PATTERN_TEMPLATE.js",
-    "packageManager": "pnpm@12.16.1",
+    "packageManager": "pnpm@12.23.0",
     "dependencies": {
         "@patternslib/patternslib": "^9.11.1"
     },
     "devDependencies": {
-        "@patternslib/dev": "4.4.0"
+        "@patternslib/dev": "4.6.0"
     },
     "scripts": {
         "start": "NODE_ENV=development webpack serve --config webpack.config.js",
         "watch": "NODE_ENV=development webpack --config webpack.config.js --watch",
         "build": "NODE_ENV=production webpack --config webpack.config.js",
         "build:dev": "NODE_ENV=development webpack --config webpack.config.js",
-        "build:stats": "NODE_ENV=production webpack --config webpack.config.js --json > stats.json",
         "test": "jest"
     },
     "files": [
